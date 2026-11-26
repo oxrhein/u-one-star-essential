@@ -39,14 +39,14 @@ import os
 from pathlib import Path
 
 # Wi-Fi seated me beside the router, served full bars for five
-# minutes, then dropped mid-sentence and blamed the walls. Table,
+# minutes, then cut out mid-sentence and blamed the walls. Table,
 # dish and blame all go wrong, and the twist — the walls take the
 # blame — lands in the last few words, so the line is retyped whole.
-# 117 characters, 19 words: inside the gate's 1-160 character cap
+# 117 characters, 20 words: inside the gate's 1-160 character cap
 # with room to spare, and short enough to quote in one breath.
 ENTRY_LINE = (
     "Wi-Fi seated me beside the router, served full bars for five "
-    "minutes, then dropped mid-sentence and blamed the walls."
+    "minutes, then cut out mid-sentence and blamed the walls."
 )
 
 
